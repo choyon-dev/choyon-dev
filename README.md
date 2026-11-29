@@ -6,7 +6,7 @@
 <br/>
 
 <!-- Animated Typing SVG -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=Web+Designer+%26+Full-Stack+Developer;5%2B+Years+of+Crafting+Digital+Experiences;Mastering+MERN+Full+Stack+Engineering;Transforming+Ideas+into+Scalable+Web+Products)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=Web+Designer+%26+Full-Stack+Developer;5%2B+Years+of+Crafting+Digital+Experiences;Next.js%2C+TypeScript+%26+MERN+Architecture;Transforming+Ideas+into+Scalable+Web+Products)](https://git.io/typing-svg)
 
 <!-- Profile Badges -->
 <p>
@@ -22,12 +22,12 @@
 ## About Me
 
 <p>
-  <b>Web Designer & Developer</b> with <b>5+ years</b> of industry experience, actively leveling up into <b>MERN Full-Stack Engineering</b>. Hands-on with <b>React, Node.js, Express, MongoDB, and TypeScript</b>—bridging pixel-perfect UI/UX design with robust REST APIs, secure authentication, and scalable database architecture.
+  <b>Web Designer & Full-Stack Developer</b> with <b>5+ years</b> of industry experience, building production-grade <b>Next.js, TypeScript, and MERN</b> web applications. Hands-on with <b>React 19, Node.js, Express 5, MongoDB, and Stripe</b>—bridging pixel-perfect UI/UX design with secure JWT/RBAC authentication, aggregation pipelines, and scalable full-stack architecture.
 </p>
 
 | Location | Experience | Current Focus | Availability |
 | :---: | :---: | :---: | :---: |
-| **Dhaka, Bangladesh** | **5+ Years Industry** | **MERN Stack & Next.js** | **Freelance & Contract** |
+| **Dhaka, Bangladesh** | **5+ Years Industry** | **Next.js, TypeScript & Production Scale** | **Freelance & Contract** |
 
 ---
 
@@ -64,15 +64,20 @@
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe"/>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 </p>
 
-### Workflow, Testing & Automation
+### Workflow, Testing & Deployment
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify"/>
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
   <img src="https://img.shields.io/badge/Make.com-6D00CC?style=for-the-badge&logo=make&logoColor=white" alt="Make"/>
@@ -84,14 +89,15 @@
 
 | Domain / Milestone | Core Technologies & Focus Areas | Progression | Status |
 |:---|:---|:---:|:---:|
-| **Web Fundamentals & UI** | Semantic HTML5, Modern CSS3, Responsive Design, Tailwind CSS, DaisyUI | `██████████ 100%` | ![Mastered](https://img.shields.io/badge/Mastered-10B981?style=flat-square) |
+| **Web Fundamentals & UI** | Semantic HTML5, Modern CSS3, Responsive Design, Tailwind CSS v4, DaisyUI | `██████████ 100%` | ![Mastered](https://img.shields.io/badge/Mastered-10B981?style=flat-square) |
 | **JavaScript & DOM Architecture** | ES6+ Syntax, Scopes, Closures, Array Methods, Async/Await, Fetch API | `██████████ 100%` | ![Mastered](https://img.shields.io/badge/Mastered-10B981?style=flat-square) |
-| **React & SPA Ecosystem** | Component Trees, Core Hooks, React Router DOM v6, React Hook Form | `████████░░ 80%` | ![Active Focus](https://img.shields.io/badge/Active%20Focus-10B981?style=flat-square) |
-| **Backend & RESTful Services** | Node.js Runtime, Express.js Framework, Routing, Custom Middleware, CORS | `██████░░░░ 65%` | ![In Progress](https://img.shields.io/badge/In%20Progress-059669?style=flat-square) |
-| **Database & ODM Modeling** | MongoDB Atlas, Mongoose ODM, Schema Architecture, Aggregation Queries | `██████░░░░ 60%` | ![In Progress](https://img.shields.io/badge/In%20Progress-059669?style=flat-square) |
-| **Authentication & Security** | Firebase Auth Integration, JWT Token Lifecycles, Role-Based Access (RBAC) | `█████░░░░░ 50%` | ![In Progress](https://img.shields.io/badge/In%20Progress-059669?style=flat-square) |
-| **Full-Stack & Payment Gateways** | End-to-End MERN Applications, Stripe & SSLCommerz Integration | `████░░░░░░ 40%` | ![Upcoming](https://img.shields.io/badge/Upcoming-6B7280?style=flat-square) |
-| **Next-Gen Production Arch** | Next.js (App Router, Server Components, SSR/SSG), TypeScript, Docker | `███░░░░░░░ 30%` | ![Planned](https://img.shields.io/badge/Planned-374151?style=flat-square) |
+| **React & SPA Ecosystem** | React 19, Component Architecture, Context API, TanStack Query, Custom Hooks, UI Systems | `██████████ 100%` | ![Mastered](https://img.shields.io/badge/Mastered-10B981?style=flat-square) |
+| **Backend & RESTful Services** | Node.js, Express 5, Modular Routing, Security Middleware, PDFKit, Nodemailer | `██████████ 100%` | ![Mastered](https://img.shields.io/badge/Mastered-10B981?style=flat-square) |
+| **Database & ODM Modeling** | MongoDB Atlas, Mongoose ODM, Aggregation Pipelines, Migrations & Seeding | `██████████ 100%` | ![Mastered](https://img.shields.io/badge/Mastered-10B981?style=flat-square) |
+| **Authentication & Security** | JWT & HttpOnly Cookies, bcryptjs, Firebase Auth, RBAC, Helmet & Rate Limiting | `██████████ 100%` | ![Mastered](https://img.shields.io/badge/Mastered-10B981?style=flat-square) |
+| **Full-Stack & Payment Gateways** | End-to-End Deployed Apps, Stripe Checkout & Webhooks, SSLCommerz | `██████████ 100%` | ![Mastered](https://img.shields.io/badge/Mastered-10B981?style=flat-square) |
+| **Next.js & TypeScript Arch** | Next.js App Router, Server Components, SSR/ISR, Server Actions, SEO, TypeScript | `██████████ 100%` | ![Mastered](https://img.shields.io/badge/Mastered-10B981?style=flat-square) |
+| **Testing, Infra & Production Scale** | Playwright E2E, API Integration Tests, Backend TS + Zod, Redis, Docker & CI/CD | `███░░░░░░░ 30%` | ![Active Focus](https://img.shields.io/badge/Active%20Focus-059669?style=flat-square) |
 
 <details>
 <summary><b>View Detailed Learning Progression & Topics</b></summary>
@@ -112,26 +118,33 @@
 - [x] Asynchronous JavaScript (Promises, `async/await`, Fetch API, Axios)
 - [x] Client Storage (`localStorage`, `sessionStorage`, Cookies)
 
-**Phase 3: React.js & Single Page Applications (Active Focus)**
-- [x] React Component Architecture, JSX & Props Flow
-- [x] Core Hooks (`useState`, `useEffect`, `useRef`, `useMemo`, `useCallback`)
-- [x] Single Page Routing with React Router DOM (Dynamic & Nested Routes)
-- [x] Form Handling & Validation with React Hook Form
-- [ ] Global State Management (Context API & TanStack Query)
+**Phase 3: React.js & Modern Frontend Architecture (Completed)**
+- [x] React 19 Component Architecture, JSX & Props Flow
+- [x] Core & Custom Hooks (`useState`, `useEffect`, `useRef`, `useMemo`, `useCallback`, `useEffectEvent`)
+- [x] Single Page & App Routing, Protected Routes & Role-Based Redirects
+- [x] Global Client State with Context API & Design Token Systems (`cva`, Tailwind CSS v4)
+- [x] Form Handling, Validation & Accessible UI Engineering
+- [x] Server-State Caching & Optimistic Updates with TanStack Query
 
-**Phase 4: Backend, Database & Authentication (Active Focus)**
-- [x] Node.js Runtime Architecture & NPM Package Ecosystem
-- [ ] Express.js Server Setup, RESTful Routing & Middleware Design
-- [ ] MongoDB Atlas Configuration & Mongoose Schema Modeling
-- [ ] Authentication Systems (Firebase Auth, JWT Token Management)
-- [ ] Full-Stack CRUD API Design & Error Handling Middleware
+**Phase 4: Backend, Database & Authentication (Completed)**
+- [x] Node.js Runtime Architecture & Modular Express 5 Server Design
+- [x] RESTful Routing, Custom Middleware, CORS, Helmet & Rate Limiting
+- [x] MongoDB Atlas, Mongoose Schema Modeling & Aggregation Pipelines (`$facet`, `$unwind`, `$group`)
+- [x] Authentication & Security (`bcryptjs`, Firebase Auth, JWT `HttpOnly` Cookies, RBAC Guards)
+- [x] Server-Side Utilities (`pdfkit` Invoices, `nodemailer` Alerts, Idempotent Migrations & Error Handling)
 
-**Phase 5: Full-Stack Integration & Production Architecture (Upcoming)**
-- [ ] End-to-End MERN Application with Secure Role-Based Access Control
-- [ ] Payment Gateway Integration (Stripe & SSLCommerz)
-- [ ] Next.js (App Router, Server Components, SSR, SSG & Server Actions)
-- [ ] TypeScript Integration for Full-Stack Type Safety
-- [ ] Production Deployment & CI/CD Pipelines (Vercel, Render, Railway, Atlas)
+**Phase 5: Full-Stack Integration & Next.js Production (Completed)**
+- [x] End-to-End Full-Stack Marketplace with Role-Based Access Control (Customer / Technician / Admin)
+- [x] Payment Gateways (Stripe Checkout & Signed Webhook Verification, SSLCommerz)
+- [x] Next.js App Router, Server Components, SSR/ISR, Server Actions, API Rewrites & SEO (`sitemap.ts`, JSON-LD)
+- [x] Frontend TypeScript & Production Deployment (Netlify, Render, MongoDB Atlas)
+
+**Phase 6: Production Scale, Testing & System Architecture (Active Focus)**
+- [ ] Full-Stack TypeScript (Backend TypeScript + Zod Schema Validation + OpenAPI Docs)
+- [ ] Automated Testing & CI/CD (API Integration Tests, Playwright E2E Smoke Suite, GitHub Actions)
+- [ ] Real-Time Architecture (Server-Sent Events / WebSockets for Live Notifications)
+- [ ] Distributed Caching & Rate Limiting with Redis
+- [ ] Containerization & Observability (Docker, Docker Compose, Structured Logging & Sentry)
 
 </details>
 
@@ -191,10 +204,10 @@
 
 | Web Development | Platform Engineering | UI/UX & Design | Optimization & Performance |
 |:---|:---|:---|:---|
-| Custom React Applications | WordPress Theme/Plugin Dev | Wireframing & Prototyping | Core Web Vitals Optimization |
-| Node.js & Express REST APIs | Shopify Store Architecture | Responsive Design Systems | Technical SEO Architecture |
+| Next.js, React & TypeScript Apps | WordPress Theme/Plugin Dev | Wireframing & Prototyping | Core Web Vitals Optimization |
+| Node.js & Express 5 REST APIs | Shopify Store Architecture | Responsive Design Systems | Technical SEO Architecture |
 | Database Modeling (MongoDB) | Webflow & Framer Development | Conversion-Focused UX | Page Speed Tuning |
-| API & Automation Workflows | Custom WooCommerce Solutions | Landing Page UI | Cross-Browser Compatibility |
+| Stripe Payments & API Workflows | Custom WooCommerce Solutions | Landing Page UI | Cross-Browser Compatibility |
 
 </div>
 
