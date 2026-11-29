@@ -156,7 +156,7 @@
 | Repository | Description | Stack | Link |
 |---|---|---|---|
 | **DevStack** | Interactive web app to explore modern technologies and assemble your ideal development stack | `React` `TypeScript` `Tailwind CSS` | [Repository →](https://github.com/choyon-dev/DevStack) · [Live →](https://devstack-sage.vercel.app) |
-| **AI-Image-Generator-Frontend** | AI Image Generator Front end With CSS Only. | `CSS` | [Repository →](https://github.com/choyon-dev/AI-Image-Generator-Frontend) |
+| **AI-Image-Generator-Frontend** | AI Image Generator Front end With CSS Only. | `CSS` `HTML` | [Repository →](https://github.com/choyon-dev/AI-Image-Generator-Frontend) |
 | **Bazar-Dor** | Daily market price tracking web application for essential commodities in Bangladesh | `Next.js` `TypeScript` `Better Auth` | [Repository →](https://github.com/choyon-dev/Bazar-Dor) · [Live →](https://bazar-dor-xi.vercel.app) |
 | **FitLog** | Fitness & workout progress tracking web application built with Next.js and React | `Next.js` `React` `TypeScript` | [Repository →](https://github.com/choyon-dev/FitLog) · [Live →](https://fit-log-bice-six.vercel.app) |
 | **StudioSpace** | Full-stack creative studio booking & management platform with PDF invoicing and JWT auth | `Next.js` `TypeScript` `Express` `MongoDB` | [Client →](https://github.com/choyon-dev/studiospace-client) · [Server →](https://github.com/choyon-dev/studiospace-server) |
