@@ -1,0 +1,48 @@
+name: Sync Featured Repositories
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/sync_featured.py"
+      - ".github/scripts/test_sync_featured.py"
+      - ".github/featured-overrides.json"
+      - ".github/workflows/update-featured.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-featured:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run sync script unit tests
+        run: python3 -m unittest discover -s .github/scripts
+
+      - name: Sync pinned repositories into README.md
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_PROFILE_TOKEN: ${{ secrets.GH_PROFILE_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 .github/scripts/sync_featured.py
+
+      - name: Commit and push updated README.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "docs: sync pinned repositories in Featured Repositories [skip ci]"
+            git push
+          else
+            echo "No changes to README.md"
+          fi

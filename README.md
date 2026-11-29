@@ -97,7 +97,7 @@
 | **Authentication & Security** | JWT & HttpOnly Cookies, bcryptjs, Firebase Auth, RBAC, Helmet & Rate Limiting | `██████████ 100%` | ![Mastered](https://img.shields.io/badge/Mastered-10B981?style=flat-square) |
 | **Full-Stack & Payment Gateways** | End-to-End Deployed Apps, Stripe Checkout & Webhooks, SSLCommerz | `██████████ 100%` | ![Mastered](https://img.shields.io/badge/Mastered-10B981?style=flat-square) |
 | **Next.js & TypeScript Arch** | Next.js App Router, Server Components, SSR/ISR, Server Actions, SEO, TypeScript | `██████████ 100%` | ![Mastered](https://img.shields.io/badge/Mastered-10B981?style=flat-square) |
-| **Testing, Infra & Production Scale** | Playwright E2E, API Integration Tests, Backend TS + Zod, Redis, Docker & CI/CD | `███░░░░░░░ 30%` | ![Active Focus](https://img.shields.io/badge/Active%20Focus-059669?style=flat-square) |
+| **Testing, Infra & Production Scale** | Playwright E2E, API Integration Tests, Backend TS + Zod, Redis, Docker & CI/CD | `███████░░░ 70%` | ![Active Focus](https://img.shields.io/badge/Active%20Focus-059669?style=flat-square) |
 
 <details>
 <summary><b>View Detailed Learning Progression & Topics</b></summary>
@@ -152,14 +152,16 @@
 
 ## Featured Repositories
 
+<!-- FEATURED_REPOS:START -->
 | Repository | Description | Stack | Link |
 |---|---|---|---|
-| **Modern-Pomodoro-Timer** | Productivity timer with dark/light mode, audio notifications, and session state | `JavaScript` `CSS` `HTML` | [Repository →](https://github.com/choyon-dev/Modern-Promodoro-Timer) |
-| **Daily-Mode-Tracker** | Mood tracker with glassmorphism UI and persistent local storage | `JavaScript` `CSS` `HTML` | [Repository →](https://github.com/choyon-dev/Daily-Mode-Tracker) |
-| **Word-Counter** | Text analysis utility with real-time word, character, and sentence analytics | `JavaScript` `HTML` | [Repository →](https://github.com/choyon-dev/Word-Counter) |
-| **Key-Code-Finder** | Developer utility for inspecting keyboard event codes and metadata | `JavaScript` `CSS` | [Repository →](https://github.com/choyon-dev/Key-Code-Finder) |
-| **AI-Image-Generator-Frontend** | Clean frontend interface for AI image generation tools | `CSS` `HTML` | [Repository →](https://github.com/choyon-dev/AI-Image-Generator-Frontend) |
-| **TheArt** | Modern landing page template emphasizing minimalist typography | `HTML` `CSS` | [Repository →](https://github.com/choyon-dev/TheArt) |
+| **DevStack** | Interactive web app to explore modern technologies and assemble your ideal development stack | `React` `TypeScript` `Tailwind CSS` | [Repository →](https://github.com/choyon-dev/DevStack) · [Live →](https://devstack-sage.vercel.app) |
+| **AI-Image-Generator-Frontend** | AI Image Generator Front end With CSS Only. | `CSS` | [Repository →](https://github.com/choyon-dev/AI-Image-Generator-Frontend) |
+| **Bazar-Dor** | Daily market price tracking web application for essential commodities in Bangladesh | `Next.js` `TypeScript` `Better Auth` | [Repository →](https://github.com/choyon-dev/Bazar-Dor) · [Live →](https://bazar-dor-xi.vercel.app) |
+| **FitLog** | Fitness & workout progress tracking web application built with Next.js and React | `Next.js` `React` `TypeScript` | [Repository →](https://github.com/choyon-dev/FitLog) · [Live →](https://fit-log-bice-six.vercel.app) |
+| **StudioSpace** | Full-stack creative studio booking & management platform with PDF invoicing and JWT auth | `Next.js` `TypeScript` `Express` `MongoDB` | [Client →](https://github.com/choyon-dev/studiospace-client) · [Server →](https://github.com/choyon-dev/studiospace-server) |
+<!-- FEATURED_REPOS:END -->
+<!-- FEATURED_REPOS:END -->
 
 ---
 

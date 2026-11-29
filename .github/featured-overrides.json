@@ -1,0 +1,43 @@
+{
+  "username": "choyon-dev",
+  "maxItems": 6,
+  "overrides": {
+    "fixmate-client": {
+      "title": "FixMate",
+      "description": "Full-stack repair service marketplace with multi-role dashboards, Stripe webhooks, and PDF invoicing",
+      "stack": ["Next.js", "TypeScript", "Express", "MongoDB", "Stripe"],
+      "liveUrl": "https://fixmatelive.netlify.app",
+      "extraLinks": [
+        { "label": "Server →", "url": "https://github.com/choyon-dev/fixmate-server" }
+      ]
+    },
+    "studiospace-client": {
+      "title": "StudioSpace",
+      "description": "Full-stack creative studio booking & management platform with PDF invoicing and JWT auth",
+      "stack": ["Next.js", "TypeScript", "Express", "MongoDB"],
+      "extraLinks": [
+        { "label": "Server →", "url": "https://github.com/choyon-dev/studiospace-server" }
+      ]
+    },
+    "Bazar-Dor": {
+      "title": "Bazar-Dor",
+      "description": "Daily market price tracking web application for essential commodities in Bangladesh",
+      "stack": ["Next.js", "TypeScript", "Better Auth"]
+    },
+    "FitLog": {
+      "title": "FitLog",
+      "description": "Fitness & workout progress tracking web application built with Next.js and React",
+      "stack": ["Next.js", "React", "TypeScript"]
+    },
+    "DevStack": {
+      "title": "DevStack",
+      "description": "Interactive web app to explore modern technologies and assemble your ideal development stack",
+      "stack": ["React", "TypeScript", "Tailwind CSS"]
+    },
+    "nextjs-neo-brutalism-developer-portfolio-template": {
+      "title": "Neo-Brutalism Portfolio",
+      "description": "Next.js 16 & Tailwind v4 developer portfolio template with interactive tools and 100/100 SEO",
+      "stack": ["Next.js", "TypeScript", "Tailwind CSS"]
+    }
+  }
+}
